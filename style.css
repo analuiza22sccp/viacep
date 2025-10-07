@@ -1,0 +1,34 @@
+/*reset*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+
+body{
+    background: #001a9c;
+    background: radial-gradient(circle, rgba(0, 26, 156, 1) 0%, rgba(28, 255, 240, 1) 100%);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.container{
+    background-color: rgb(161, 205, 255);
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0,1);
+    width: 500px;
+    text-align: center;
+}
+h1{
+    color: black;
+    margin-bottom: 20px;
+}
+form{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
